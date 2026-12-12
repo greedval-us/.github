@@ -1,0 +1,37 @@
+name: Ошибка / Bug report
+description: Помогите повторить ошибку и понять её последствия. / Help us reproduce the problem.
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Используйте вымышленные данные. Не прикладывайте ключи, рабочие файлы и полные журналы. Об уязвимостях сообщайте по закрытому каналу.
+
+        Use synthetic data. Omit secrets, internal files, and raw logs. Report security issues privately.
+  - type: textarea
+    id: steps
+    attributes:
+      label: Как повторить / Steps to reproduce
+      placeholder: |
+        1. Открыть календарь.
+        2. Выбрать тестовую запись.
+        3. Дважды перенести срок.
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Что произошло / Actual result
+      description: Как это помешало работе? / How did it affect your task?
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Какой результат ожидался / Expected result
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Версия и окружение / Version and environment
+      description: Если известны, укажите версию приложения, ОС или браузер. / Include the app version, OS, or browser if known.
