@@ -1,0 +1,29 @@
+name: Предложение / Feature request
+description: Расскажите о задаче и нужном результате. / Describe the use case and the outcome you need.
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Приводите вымышленные примеры без персональных и служебных данных.
+        Use fictional examples without personal or internal data.
+  - type: textarea
+    id: problem
+    attributes:
+      label: Что нужно сделать / Use case
+      description: Кому это нужно и что сейчас мешает? / Who needs this and what gets in the way today?
+      placeholder: Каждый понедельник я вручную выбираю задачи на ближайшую неделю.
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: Как проверить результат / Expected outcome
+      description: Приведите пример того, что должно получиться. / Give an example of what success would look like.
+      placeholder: В понедельник я открываю календарь и сразу вижу все сроки до воскресенья включительно.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Другие варианты / Alternatives
+      description: Если уже пробовали обходной путь, расскажите о нём. / Describe any workaround you have tried.
